@@ -1,0 +1,6 @@
+{
+  "name": "SUNBREW — Raw Living Kombucha",
+  "description": "Artisanal raw living kombucha brewed in Lisbon, Portugal. Interactive 3D showcase featuring Lemon & Honey, Hibiscus, Blood Orange, and Ginger.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
